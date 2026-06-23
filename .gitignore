@@ -1,0 +1,5 @@
+.DS_Store
+*.ipa
+.build/
+DerivedData/
+*.xcarchive
